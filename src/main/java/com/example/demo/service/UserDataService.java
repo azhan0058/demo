@@ -1,3 +1,19 @@
+package com.example.demo.service;
+
+// Spring annotations
+import org.springframework.stereotype.Service;
+import org.springframework.beans.factory.annotation.Autowired;
+
+// Java utilities
+import java.util.List;
+
+// Your project classes
+import com.example.demo.model.UserData;
+import com.example.demo.model.Todo;
+import com.example.demo.model.Note;
+import com.example.demo.model.Task;
+import com.example.demo.repository.UserDataRepository;
+
 @Service
 public class UserDataService {
 

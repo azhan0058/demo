@@ -1,3 +1,18 @@
+package com.example.demo.controller;
+
+// Spring annotations
+import org.springframework.web.bind.annotation.*;
+import org.springframework.beans.factory.annotation.Autowired;
+
+// Java utilities
+import java.util.List;
+import java.util.Map;
+
+// Your project classes
+import com.example.demo.model.Note;
+import com.example.demo.model.UserData;
+import com.example.demo.service.UserDataService;
+
 @RestController
 @RequestMapping("/note")
 public class NoteController {

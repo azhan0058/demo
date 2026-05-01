@@ -1,3 +1,21 @@
+package com.example.demo.service;
+
+// Spring annotations
+import org.springframework.stereotype.Service;
+import org.springframework.beans.factory.annotation.Autowired;
+
+// Spring Security
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.security.core.userdetails.UserDetailsService;
+
+// Java utilities
+import java.util.ArrayList;
+
+// Your project classes
+import com.example.demo.model.User;
+import com.example.demo.repository.UserRepository;
+
+
 @Service
 public class CustomUserService implements UserDetailsService {
 
