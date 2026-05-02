@@ -15,6 +15,7 @@ import com.example.demo.service.UserDataService;
 
 @RestController
 @RequestMapping("/task")
+@CrossOrigin(origins = "https://turbo-succotash-gxq4v6g4g7pphv9jq-3000.app.github.dev", allowCredentials = "true")
 public class TaskController {
 
     @Autowired
