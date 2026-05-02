@@ -7,12 +7,14 @@ import com.example.demo.util.EmailService;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.Map;
 
 @RestController
 @RequestMapping("/auth")
+@CrossOrigin(origins = "https://turbo-succotash-gxq4v6g4g7pphv9jq-3000.app.github.dev", allowCredentials = "true")
 public class AuthController {
 
     @Autowired
